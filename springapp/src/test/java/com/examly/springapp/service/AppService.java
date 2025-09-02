@@ -32,7 +32,7 @@ public class AppService {
     // public Document updateDocument(Long id, Document document) { document.setId(id); return documentRepo.save(document); }
     // public void deleteDocument(Long id) { documentRepo.deleteById(id); }
 
-    // Folders CRUD
+    // Folders CRUD operation
     public List<Folder> getAllFolders() { return folderRepo.findAll(); }
     public Folder saveFolder(Folder folder) { return folderRepo.save(folder); }
     public Folder updateFolder(Long id, Folder folder) { folder.setId(id); return folderRepo.save(folder); }
