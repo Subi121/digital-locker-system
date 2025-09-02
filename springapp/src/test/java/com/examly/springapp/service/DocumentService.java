@@ -18,7 +18,7 @@ public class DocumentService {
     @Autowired
     private DocumentRepository documentRepository;
 
-    // ✅ Save document directly using filename, email, and bytes
+    //  Save document directly using filename, email, and bytes
     public Document saveDocument(String filename, String email, byte[] fileData) {
         Document document = new Document();
         document.setFilename(filename);
@@ -27,12 +27,12 @@ public class DocumentService {
         return documentRepository.save(document);
     }
 
-    // ✅ Get single document by ID
+    //  Get single document by ID
     public Optional<Document> getDocument(Long id) {
         return documentRepository.findById(id);
     }
 
-    // ✅ Get metadata only (id, filename, email) without fileData
+    //  Get metadata only (id, filename, email) without fileData
     public List<Map<String, Object>> getAllMetadata() {
         List<Document> documents = documentRepository.findAll();
         List<Map<String, Object>> metadataList = new ArrayList<>();
