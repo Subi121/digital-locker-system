@@ -1,0 +1,91 @@
+.doc-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background: linear-gradient(to bottom right, #ffffff, #e0f2fe, #f3e8ff); */
+  padding: 3rem;
+}
+
+.doc-card {
+  max-width: 900px; /* Bigger card */
+  width: 100%;
+  background: #fff;
+  border-radius: 2rem;
+  padding: 3rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+  border: 2px solid #e9d5ff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.doc-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+}
+
+.doc-card h1 {
+  font-size: 3rem; /* Bigger title */
+  font-weight: 900;
+  color: #7e22ce; /* purple */
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.doc-card p {
+  font-size: 1.3rem;
+  color: #374151; /* gray */
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.doc-card strong {
+  color: #2563eb; /* blue */
+}
+
+.doc-btn {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  background: linear-gradient(to right, #3b82f6, #9333ea);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 1rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-top: 2rem;
+}
+.doc-actions {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center; 
+  gap: 1.5rem; 
+}
+.doc-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.doc-preview {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+
+.doc-preview p {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #7e22ce;
+  margin-bottom: 1rem;
+}
+
+.doc-preview img {
+  max-width: 100%;
+  max-height: 500px; 
+  border: 3px solid #e9d5ff;
+  border-radius: 1.5rem;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.doc-preview img:hover {
+  transform: scale(1.03);
+}

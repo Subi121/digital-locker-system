@@ -1,0 +1,101 @@
+.upload-page {
+    margin-top: 65px;
+  min-height: 70vh;
+  border: 1px solid #ccc ;
+  background: white; 
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  color: #222;
+}
+
+
+.upload-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.upload-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #6a0dad, #4361ee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; 
+}
+
+.upload-header p {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+  color: #555;
+}
+
+.upload-sections {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.upload-card {
+  background: #f9f9ff; 
+  border: 1px solid #e6e6f5;
+  border-radius: 16px;
+  padding: 25px;
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+  box-shadow: 0 6px 16px rgba(67, 97, 238, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.upload-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(106, 13, 173, 0.15);
+}
+
+.upload-card h2 {
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  color: #6a0dad; 
+}
+
+.upload-card input,
+.upload-card select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 1rem;
+  background: #fff;
+  color: #333;
+  transition: border 0.2s ease;
+}
+
+.upload-card input:focus,
+.upload-card select:focus {
+  border: 1px solid #6a0dad;
+  box-shadow: 0 0 6px rgba(106, 13, 173, 0.2);
+}
+
+.upload-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #6a0dad, #4361ee);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.upload-card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(67, 97, 238, 0.3);
+}

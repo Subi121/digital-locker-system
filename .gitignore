@@ -1,0 +1,26 @@
+# React frontend
+reactapp/node_modules/
+reactapp/build/
+reactapp/.env
+reactapp/.env.*
+
+# Spring Boot backend
+springapp/target/
+springapp/.mvn/
+springapp/mvnw
+springapp/mvnw.cmd
+springapp/*.log
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.swp
+*.swo
